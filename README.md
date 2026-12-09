@@ -4,7 +4,7 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.20709965.svg)](https://doi.org/10.5281/zenodo.20709965)
 
-GitHub Pages site for the Collaborative Lower Atmospheric Mobile Profiling System (CLAMPS): facility information, curated example cases, first-decade deployment history, bibliometric analysis, and figure-reproduction notebooks.
+GitHub Pages site for the Collaborative Lower Atmospheric Mobile Profiling System (CLAMPS): facility information, curated example cases, first-decade deployment history, bibliometric analysis, and figure-reproduction notebooks. Content supports the published 10-year review in BAMS: [![DOI](https://img.shields.io/badge/DOI-10.1175%2FBAMS--D--25--0176.1-blue.svg)](https://doi.org/10.1175/BAMS-D-25-0176.1)
 
 **Live site:** [https://eeeeelizzzzz.github.io/CLAMPS_Resources/](https://eeeeelizzzzz.github.io/CLAMPS_Resources/index.html)
 
